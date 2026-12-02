@@ -49,7 +49,7 @@ Sections animate in through a repeated pattern. An element gets `data-animate="a
 
 ## Deployment
 
-The site deploys to Vercel as a static site. `vercel.json` sets `framework: null`, an empty `buildCommand` and `outputDirectory: "dist"`, so Vercel serves `dist/` as-is without building. Run `npm run generate` locally before deploying. `dist/` is gitignored but not listed in `.vercelignore`, so a CLI deploy uploads it. The `Procfile` is a leftover from the old Heroku setup.
+The site deploys to Vercel as a static site. `vercel.json` sets `framework: null`, an empty `buildCommand` and `outputDirectory: "dist"`, so Vercel serves `dist/` as-is without building. Run `npm run generate` locally, then `npx vercel deploy --prod` (deploys are CLI-only; pushing to GitHub does not deploy). `dist/` is gitignored but not listed in `.vercelignore`, so a CLI deploy uploads it. The `Procfile` is a leftover from the old Heroku setup.
 
 ## Code conventions
 
