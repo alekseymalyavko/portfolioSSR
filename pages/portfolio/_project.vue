@@ -95,10 +95,25 @@ export default {
     }
   },
   head() {
+    const project = this.currentProject || {}
+    const name = String(this.$route.params.project)
+    const title = `${name} · ${project.descr || 'Project'} | Aleks Malyavko`
+    const fullText = project.fullDescr || project.descr || `Project ${name} by Aleks Malyavko.`
+    const description = fullText.length > 160 ? fullText.slice(0, 157).replace(/\s+\S*$/, '') + '…' : fullText
+    const url = `https://aleksmalyavko.com/portfolio/${name}`
+    const image = project.images && project.images[0] ? `https://aleksmalyavko.com${project.images[0]}` : undefined
     return {
-      title: this.title,
+      title,
       meta: [
-        { hid: 'description', name: 'description', content: `Project ${String(this.$route.params.project).toUpperCase()}, information about project, images links and stack which was used.` }
+        { hid: 'description', name: 'description', content: description },
+        { hid: 'og:type', property: 'og:type', content: 'article' },
+        { hid: 'og:title', property: 'og:title', content: title },
+        { hid: 'og:description', property: 'og:description', content: description },
+        { hid: 'og:url', property: 'og:url', content: url },
+        ...(image ? [{ hid: 'og:image', property: 'og:image', content: image }] : [])
+      ],
+      link: [
+        { hid: 'canonical', rel: 'canonical', href: url }
       ]
     }
   },

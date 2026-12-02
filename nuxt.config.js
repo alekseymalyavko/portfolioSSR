@@ -1,9 +1,15 @@
 const isDev = process.env.NODE_ENV !== 'production';
+const projects = require('./assets/projects.json');
+
+const SITE_URL = 'https://aleksmalyavko.com';
+const SITE_TITLE = 'Aleks Malyavko | Full-Stack & Frontend Engineer · React, Next.js';
+const SITE_DESCRIPTION = 'Senior Full-Stack / Frontend Engineer in Warsaw, 8+ years. React, TypeScript, Next.js, Node.js, web performance and Core Web Vitals. Open to remote and B2B.';
 
 process.noDeprecation = true;
 
 module.exports = {
-  mode: 'universal',
+  // deployed to Vercel as a fully static site (npm run generate -> dist/)
+  target: 'static',
   ...(!isDev && {
     modern: 'client'
   }),
@@ -11,16 +17,18 @@ module.exports = {
     htmlAttrs: {
       lang: 'en'
     },
-    title: 'Aleks Malyavko | Software Engineer',
+    title: SITE_TITLE,
     meta: [
       { charset: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { name: 'description', content: 'Hire Professional Freelancer, JavaScript / Vue / React Developer. Building applications and websites, design UX/UI, creating animations and interactive experiences.'},
+      { hid: 'description', name: 'description', content: SITE_DESCRIPTION },
+      { name: 'author', content: 'Aleks Malyavko' },
       { name: 'theme-color', content: '#4cfc33'},
       { name: 'google-site-verification', content: '5xveBIMAKbrs8XryW38TaiRi53IVyyAJXyUk7h43xt8'},
       { name: 'yandex-verification', content: '415d9e03474cd958'}
     ],
     link: [
+      { hid: 'canonical', rel: 'canonical', href: SITE_URL + '/' },
       { rel: 'icon', type: 'image/x-icon', href: 'https://aleksmalyavko.com/favicon.ico' },
       { rel: 'icon', type: 'image/png', href: 'https://aleksmalyavko.com/images/icon.png' },
       { rel: 'apple-touch-icon', href: 'https://aleksmalyavko.com/images/icon.png' },
@@ -31,44 +39,67 @@ module.exports = {
     script: [
       {
         type: 'application/ld+json',
-        innerHTML: JSON.stringify(
-          {
-            '@context': 'http://schema.org',
+        innerHTML: JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'ProfilePage',
+          'mainEntity': {
             '@type': 'Person',
+            'name': 'Aleks Malyavko',
+            'jobTitle': 'Senior Full-Stack / Frontend Engineer',
+            'description': SITE_DESCRIPTION,
+            'url': SITE_URL,
+            'image': SITE_URL + '/images/me.jpg',
+            'email': 'mailto:aleksmalyavko@gmail.com',
             'address': {
               '@type': 'PostalAddress',
-              'addressCountry': 'PLN',
-              'addressLocality': 'Warsaw'
+              'addressLocality': 'Warsaw',
+              'addressCountry': 'PL'
             },
-            'name': 'Aleks Malyavko',
-            'image': 'https://aleksmalyavko.com/images/me1.png',
-            'email': 'mailto:aleksmalyavko@gmail.com',
-            'url': 'https://aleksmalyavko.com',
-            'jobTitle': 'Software Engineer',
+            'alumniOf': {
+              '@type': 'CollegeOrUniversity',
+              'name': 'Belarusian State Economic University'
+            },
+            'knowsLanguage': ['English', 'Polish'],
+            'knowsAbout': [
+              'React', 'TypeScript', 'JavaScript', 'Next.js', 'Node.js',
+              'PostgreSQL', 'MongoDB', 'Web Performance', 'Core Web Vitals',
+              'Web Accessibility', 'Technical SEO', 'Shopify', 'Cloudflare Workers'
+            ],
             'sameAs': [
-              'https://aleksmalyavko.com',
-              'http://github.com/alekseymalyavko',
-              'http://linkedin.com/in/aleks-malyavko-8b745b1ab'
+              'https://www.linkedin.com/in/aleks-malyavko-8b745b1ab/',
+              'https://github.com/alekseymalyavko'
             ]
           }
-        )
+        })
       }
     ]
   },
   meta: {
-    name: 'Aleks Malyavko | Software Engineer',
-    description: 'Hire Professional Freelancer, JavaScript / Vue / React Developer. Building applications and websites, design UX/UI, creating animations and interactive experiences.',
-    viewport: 'width=device-width, initial-scale=1, shrink-to-fit=no',
+    name: SITE_TITLE,
+    description: SITE_DESCRIPTION,
     author: 'Aleks Malyavko',
-    twitterCard: 'summary',
-    ogHost: 'https://aleksmalyavko.com',
+    lang: 'en',
+    ogType: 'profile',
+    ogSiteName: 'Aleks Malyavko',
+    ogTitle: SITE_TITLE,
+    ogDescription: SITE_DESCRIPTION,
+    ogHost: SITE_URL,
+    ogUrl: SITE_URL + '/',
     ogImage: {
-      path: '/images/icon-512.png'
-    }
+      path: '/images/me.jpg',
+      width: 1234,
+      height: 1399,
+      type: 'image/jpeg'
+    },
+    twitterCard: 'summary'
+  },
+  generate: {
+    // prerender every project page so search engines get real HTML
+    routes: projects.map(project => `/portfolio/${project.title}`)
   },
   rootDir: __dirname,
   manifest: {
-    name: 'Aleks Malyavko Site',
+    name: 'Aleks Malyavko · Full-Stack Engineer',
     short_name: 'Aleks Malyavko',
     icons: [
       {
@@ -96,30 +127,7 @@ module.exports = {
   css: [
     'assets/main.css'
   ],
-  router: {
-    scrollBehavior: async (to, from, savedPosition) => {
-      if (savedPosition) {
-        return savedPosition
-      }
-      const findEl = async (hash, x) => {
-        return document.querySelector(hash) ||
-          new Promise((resolve, reject) => {
-            if (x > 50) {
-              return resolve()
-            }
-            setTimeout(() => { resolve(findEl(hash, ++x || 1)) }, 100)
-          })
-      }
-      if (to.hash) {
-        let el = await findEl(to.hash)
-        const headerHeight = 56;
-
-        return window.scrollTo({top: el.offsetTop - headerHeight, behavior: 'smooth'})
-      }
-      return { x: 0, y: 0 }
-    }
-  },
-  plugins: [    
+  plugins: [
     { 
       src: '~/plugins',
       mode: 'client'
@@ -139,13 +147,20 @@ module.exports = {
   ],
   buildModules: [
     '@nuxtjs/pwa',
-    ['@nuxtjs/google-analytics', 
-      {
-        id: 'G-0KLWF2BSH5'
-      }
-    ]
+    '@nuxtjs/google-gtag'
   ],
+  pwa: {
+    // manifest icons are listed explicitly above, no need to generate them
+    icon: false
+  },
+  'google-gtag': {
+    id: 'G-0KLWF2BSH5'
+  },
   build: {
+    loaders: {
+      // sass-loader 10 (last webpack 4 compatible) still uses the legacy Sass JS API
+      scss: { sassOptions: { silenceDeprecations: ['legacy-js-api'] } }
+    },
     optimizeCss: false,
     filenames: {
       app: ({ isDev }) => isDev ? '[name].js' : 'js/[contenthash].js',

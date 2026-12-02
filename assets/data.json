@@ -23,8 +23,8 @@
     "title": "follow me"
   },
   "hero": {
-    "title": "Hi, <br/>I'm Aleks <br/> Software Engineer",
-    "skills": "HTML5 / CSS3 / JAVASCRIPT / VUE / REACT",
+    "title": "Hi, <br/>I'm Aleks <br/>Full-Stack Engineer",
+    "skills": "React / TypeScript / Next.js / Node.js",
     "caption1": "and i",
     "creative": " love ",
     "creativeTitle": "Click me :)",
@@ -34,33 +34,33 @@
   "about": {
     "sectionSubtitle": "who i am",
     "sectionTitle": "about me",
-    "title": "I'm Software Engineer",
+    "title": "I'm a Senior Software Engineer",
     "descr": [
-      "I like all things that live on the internet, whether that be websites, applications, or anything in between, so I'm developing with a passion any kind of web applications or websites with minimalistic design and simplicity. My goal is to build products with high performance and quality.",
-      "Well-organized and person, independent employee with high attention to detail, problem solver, and perfectionist. Fan of sports and any outdoor activities, also like reading literature about marketing & psychology.",
-      "Graduated from university have a bachelor's degree in economic cybernetics as well as a master's degree in economic informatics, has science work about spreading information in social networks (data analysis & forecast).",
-      "I have been developing for more than 5 years and am open to new directions and opportunities."
+      "I build web products end to end: fast interfaces in React, TypeScript and Next.js, and the backend behind them in Node.js, PostgreSQL and serverless functions. For 8+ years I have worked on projects for clients in the US and EU, from large enterprise platforms to e-commerce and ticketing systems.",
+      "Most of my recent work is about speed, accessibility and shared components that many sites depend on, where backward compatibility is the hard part. On client projects I am often the only engineer, so I work out requirements, choose the approach, estimate, build, test, deploy and support what I ship.",
+      "I use AI tools every day (Claude Code, Copilot, Codex) and review every change myself. Right now I am building my own multi-model orchestrator with context control.",
+      "I hold a Master's degree in Economic Informatics and a Bachelor's in Economic Cybernetics (BSEU, Minsk). My Master's work was about how information spreads in social networks, with data analysis and forecasting. Outside of work I like sports and the outdoors."
     ],
     "image": {
       "text": "Aleks Malyavko"
     },
     "personal": [
-      { 
-        "category" : "Full Name",
+      {
+        "category": "Full Name",
         "value": "Aleks Malyavko"
       },
-      { 
-        "category" : "Education",
-        "value": "Masters's Degree"
+      {
+        "category": "Experience",
+        "value": "8+ years"
       },
-      { 
-        "category" : "Location",
-        "value": "Poland, Warsaw"
+      {
+        "category": "Location",
+        "value": "Warsaw, Poland"
       }
     ],
     "btn": [
       {
-        "text": "downoload cv"
+        "text": "download cv"
       },
       {
         "text": "contact me"
@@ -71,46 +71,46 @@
     "title": "Directions of work",
     "directions": [
       {
-        "title": "Web-development",
-        "percent": 95,
-        "descr": "Creating web applications (SPA, SSR), responsive and cross-browser sites, and working with different APIs."
+        "title": "Frontend development",
+        "percent": 99,
+        "descr": "React, TypeScript and Next.js apps, design systems and Web Components, CMS-driven UI (Contentstack, AEM, WordPress, Webflow, Shopify)."
       },
       {
-        "title": "UX/UI design",
-        "percent": 70,
-        "descr": "Design minimalist and simple sites with a big variety of animation effects."
+        "title": "Backend & integrations",
+        "percent": 99,
+        "descr": "Node.js and Express APIs, serverless functions (Cloudflare Workers, Vercel), PostgreSQL and MongoDB, webhooks and third-party APIs, PHP."
       },
       {
-        "title": "Analytics",
-        "percent": 60,
-        "descr": "Since I graduated from economic cybernetics, I can analyze the data and draw conclusions based on them, building various models of processes."
+        "title": "Performance & accessibility",
+        "percent": 99,
+        "descr": "Core Web Vitals, responsive images and lazy loading, WCAG and WAI-ARIA patterns, technical SEO."
       }
     ]
   },
   "services": {
     "sectionSubtitle": "what i do",
     "sectionTitle": "services",
-    "sectionNote": "Of course, I can provide other services that are related to the Internet, just contact me for the further details",
+    "sectionNote": "Open to senior full-stack and frontend roles and to selected freelance projects. Just contact me for the details.",
     "services": [
-      {
-        "icon": "design",
-        "title": "Design",
-        "descr": "Design simple and minimalistic UI/UX interfaces (Figma)"
-      },
       {
         "icon": "development",
         "title": "Development",
-        "descr": "Develop web applications and sites with modern technologies (React, Vue)"
+        "descr": "Web apps and sites end to end: React, Next.js and TypeScript on the front, Node.js, PostgreSQL and serverless on the back"
+      },
+      {
+        "icon": "design",
+        "title": "UI & components",
+        "descr": "Reusable components and design systems, accessible and easy for content editors to configure (Figma, Storybook)"
       },
       {
         "icon": "seo",
-        "title": "Seo",
-        "descr": "Promotion of sites as SEO in different search engines (Google, Yandex)"
+        "title": "Performance & SEO",
+        "descr": "Faster pages and better Core Web Vitals, technical SEO, audits that find what actually slows the page down"
       },
       {
         "icon": "support",
         "title": "Support",
-        "descr": "Support for existing projects bug fixing (AEM, WordPress, OpenCart)"
+        "descr": "Taking over and modernizing existing projects: security fixes, upgrades, new features (WordPress, Shopify, AEM, Webflow)"
       }
     ]
   },
@@ -119,18 +119,52 @@
     "sectionTitle": "skills & experience",
     "title": "Work experience",
     "descr": [
-      "The main side of my experience in the web is the front-end side (client side of the web).",
-      "HTML5, CSS3, JS, building small and medium web apps with Vue or React, features, animations, working with APIs, creating and designing responsive websites. Also engaged in website promotion as SEO (Google, Yandex). Have experience working with such CMS as WordPress, OpenCart and AEM.",
-      "Have large plenty of freelance projects with various stacks including full-stack development (NodeJS, NuxtJS, Express, MongoDB). As well as I worked in a start-up company that was engaged in the search and sale of tickets for any kind of transport. Now I'm working in a large outsourcing company.",
-      "All my skills and stack which I used while developing are placed on a cube that you are able to move."
+      "Over 8+ years I have built web products for clients in the US and EU. Recently: faster pages and lighter images on the website of a global tech company, done inside a shared component library that many projects depend on; a Playwright tool that finds the LCP element on production pages; tests and security fixes for SSR apps; a shared header and footer used in 9 locales.",
+      "Before that: reusable Web Components on AEM for the website of a global hardware manufacturer, a product search UI in React, Angular components for a consulting company's customer portal, corporate sites on WordPress and Webflow, and a membership platform with 10,000+ users, where I am the only engineer and raised the PageSpeed score from about 50 to 90.",
+      "I also build full-stack projects from scratch. Right now I am the only engineer behind the ticketing and invoicing system of a music festival in Poland (Shopify, Node.js, Cloudflare Workers, Supabase): about 7,500 tickets issued and invoices created automatically through an accounting API.",
+      "All my skills and stack are placed on a cube that you are able to move."
     ],
     "skills": [
-      ["HTML", "CSS", "JavaScript"],
-      ["React", "Vue", "Web-components"],
-      ["jQuery", "LoDash", "Bootstrap", "Materialize", "ChartJS"],
-      ["NodeJS", "Mongoose", "NuxtJS", "WebPack"],
-      ["AEM", "WordPress", "OpenCart"],
-      ["SEO", "GoogleMap API", "VK API", "YMAPS API"]
+      [
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS / SCSS"
+      ],
+      [
+        "React",
+        "Next.js",
+        "Vue",
+        "Angular",
+        "Web Components"
+      ],
+      [
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "MongoDB",
+        "PHP"
+      ],
+      [
+        "Tailwind",
+        "Storybook",
+        "GSAP",
+        "Figma"
+      ],
+      [
+        "Jest",
+        "Playwright",
+        "Docker",
+        "Kubernetes",
+        "Cloudflare"
+      ],
+      [
+        "Shopify",
+        "AEM",
+        "Contentstack",
+        "WordPress",
+        "Webflow"
+      ]
     ],
     "btn": "Contact me"
   },
@@ -139,50 +173,50 @@
     "sectionTitle": "portfolio",
     "projects": [
       {
-        "type": "site",
-        "title": "metrica",
-        "descr": "Responsive and cross-browser site with a unique design for the creative agency (RU)",
-        "stack": "UX / UI / HTML / CSS / JS / SEO",
-        "btn": "More",
-        "link": "/metrica"
-      },
-      {
-        "type": "site",
-        "title": "altcheck",
-        "descr": "Responsive site with a table for displaying cryptocurrency data",
-        "stack": "HTML / SCSS / React",
-        "btn": "More",
-        "link": "/altcheck"
-      },
-      {
-        "type": "site",
-        "title": "ballonbar",
-        "descr": "The responsive site as online shop, built on WordPress (CA)",
-        "stack": "WordPress / CSS / JS / jQuery / Woocomerce",
-        "btn": "More",
-        "link": "/ballonbar"
-      },
-      {
         "type": "app",
         "title": "rex-stat",
-        "descr": "Web application for analyzing data from thematic communities from the social networks (DataVisualization)",
-        "stack": "NodeJS / MongoDB / React / JSX / ChartJS / VK API / CSS",
+        "descr": "Analytics app from my Master's work: collects social network community stats and forecasts audience dynamics",
+        "stack": "React / Node.js / MongoDB / Chart.js / VK API",
         "btn": "More",
         "link": "/rex-stat"
       },
       {
         "type": "app",
-        "title": "nom",
-        "descr": "Web application for food delivery to customers from different restaurant vendors",
-        "stack": "Vue / Vuex / SCSS / YMAPS API",
+        "title": "rest-app",
+        "descr": "Order management SPA for restaurants and couriers, front end and back end",
+        "stack": "Vue / Vuex / Node.js",
         "btn": "More",
-        "link": "/nom"
+        "link": "/rest-app"
+      },
+      {
+        "type": "site",
+        "title": "ballonbar",
+        "descr": "Online shop with payments and delivery, built on WordPress (Canada)",
+        "stack": "WordPress / WooCommerce / JS / jQuery / CSS",
+        "btn": "More",
+        "link": "/ballonbar"
+      },
+      {
+        "type": "site",
+        "title": "altcheck",
+        "descr": "Responsive site with a dynamic table for cryptocurrency data: sort, filter and search",
+        "stack": "React / SCSS / HTML",
+        "btn": "More",
+        "link": "/altcheck"
+      },
+      {
+        "type": "site",
+        "title": "metrica",
+        "descr": "Site with a unique design for a creative agency, PageSpeed score 92",
+        "stack": "UX / UI / HTML / CSS / JS / SEO",
+        "btn": "More",
+        "link": "/metrica"
       },
       {
         "type": "sites",
         "title": "other",
-        "descr": "Responsive, cross-browser and fast sites with a unique design for business",
-        "stack": "UX / UI / HTML / CSS / JS / SEO / jQuery / Bootstrap / React / Vue / PWA",
+        "descr": "Responsive, fast sites with a unique design for small businesses",
+        "stack": "UX / UI / HTML / CSS / JS / SEO / React / Vue / PWA",
         "btn": "More",
         "link": "/other"
       }
@@ -192,14 +226,14 @@
     "sectionSubtitle": "get in touch",
     "sectionTitle": "contacts",
     "title": "just say hello!",
-    "descr": "I am interested in freelance opportunities. However, if you have other requests or questions, just mail me, and I'll try my best to get back to you!",
+    "descr": "I'm open to senior full-stack and frontend roles (B2B or employment, remote or in Warsaw) and to selected freelance projects. Available immediately. Write me and I'll get back to you soon!",
     "contacts": {
       "mail": "aleksmalyavko@gmail.com",
-      "location": "Poland, Warsaw"
+      "location": "Warsaw, Poland"
     },
     "message": {
       "success": "Message was sent",
-      "success2": "Thank you for your reply!",
+      "success2": "Thank you for your message!",
       "error": "Oops! Something went wrong :("
     },
     "form": {

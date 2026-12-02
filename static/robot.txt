@@ -1,6 +1,0 @@
-User-agent: *
-Disallow: 
-
-User-agent: YandexBot
-Disallow: 
-Sitemap: https://aleksmalyavko.com/sitemap.xml
