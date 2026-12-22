@@ -1,16 +1,12 @@
 # portfolio-ssr
 
-> portfolio page, created with ssr
+Personal portfolio site at [aleksmalyavko.com](https://aleksmalyavko.com). Nuxt 2, generated as a static site and deployed to Vercel.
 
-## Build Setup
-$ npm install # Or yarn install
+```bash
+npm install
+npm run dev        # localhost:3000
+npm run generate   # static build to dist/
+npx vercel deploy --prod
+```
 
-# serve with hot reload at localhost:3000
-$ npm run dev
-
-# build for production and launch server
-$ npm run build
-$ npm start
-
-# generate static project
-$ npm run generate
+Site content lives in `assets/data.json` and `assets/projects.json`.

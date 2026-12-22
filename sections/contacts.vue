@@ -25,12 +25,11 @@
 </template>
 
 <script>
-import { PhoneIcon, MailIcon, LocationIcon } from '~/components/icons/index'
+import { MailIcon, LocationIcon } from '~/components/icons/index'
 
 export default {
   props: ['text'],
   components: {
-    PhoneIcon,
     MailIcon,
     LocationIcon
   },

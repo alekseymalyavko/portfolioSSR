@@ -12,7 +12,7 @@ npm run generate   # Static export to dist/ (this is what gets deployed)
 npm run lint       # ESLint over .js and .vue files
 ```
 
-There is no test suite. ESLint also runs as a webpack pre-loader on the client bundle during `npm run dev`, so lint errors show up in the dev overlay. The `precommit` script in package.json is not wired to a hook runner (no husky), so run `npm run lint` manually before committing.
+There is no test suite. ESLint also runs as a webpack pre-loader on the client bundle during `npm run dev`, so lint errors show up in the dev overlay. There is no pre-commit hook, so run `npm run lint` manually before committing.
 
 ## Architecture
 
@@ -49,7 +49,7 @@ Sections animate in through a repeated pattern. An element gets `data-animate="a
 
 ## Deployment
 
-The site deploys to Vercel as a static site. `vercel.json` sets `framework: null`, an empty `buildCommand` and `outputDirectory: "dist"`, so Vercel serves `dist/` as-is without building. Run `npm run generate` locally, then `npx vercel deploy --prod` (deploys are CLI-only; pushing to GitHub does not deploy). `dist/` is gitignored but not listed in `.vercelignore`, so a CLI deploy uploads it. The `Procfile` is a leftover from the old Heroku setup.
+The site deploys to Vercel as a static site. `vercel.json` sets `framework: null`, an empty `buildCommand` and `outputDirectory: "dist"`, so Vercel serves `dist/` as-is without building. Run `npm run generate` locally, then `npx vercel deploy --prod` (deploys are CLI-only; pushing to GitHub does not deploy). `dist/` is gitignored but not listed in `.vercelignore`, so a CLI deploy uploads it.
 
 ## Code conventions
 
