@@ -1,4 +1,4 @@
+# The archived first version of aleksmalyavko.com. Crawling stays allowed so search engines
+# can see the noindex (meta tag and X-Robots-Tag header) and drop these pages.
 User-agent: *
 Allow: /
-
-Sitemap: https://aleksmalyavko.com/sitemap.xml

@@ -1,7 +1,8 @@
 const isDev = process.env.NODE_ENV !== 'production';
 const projects = require('./assets/projects.json');
 
-const SITE_URL = 'https://aleksmalyavko.com';
+// the archived first version: lives on old.aleksmalyavko.com, kept out of search (noindex)
+const SITE_URL = 'https://old.aleksmalyavko.com';
 const SITE_TITLE = 'Aleks Malyavko | Full-Stack & Frontend Engineer · React, Next.js';
 const SITE_DESCRIPTION = 'Senior Full-Stack / Frontend Engineer in Warsaw, 8+ years. React, TypeScript, Next.js, Node.js, web performance and Core Web Vitals. Open to remote and B2B.';
 
@@ -23,16 +24,17 @@ module.exports = {
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       { hid: 'description', name: 'description', content: SITE_DESCRIPTION },
       { name: 'author', content: 'Aleks Malyavko' },
+      { hid: 'robots', name: 'robots', content: 'noindex' },
       { name: 'theme-color', content: '#4cfc33'},
       { name: 'google-site-verification', content: '5xveBIMAKbrs8XryW38TaiRi53IVyyAJXyUk7h43xt8'},
       { name: 'yandex-verification', content: '415d9e03474cd958'}
     ],
     link: [
       { hid: 'canonical', rel: 'canonical', href: SITE_URL + '/' },
-      { rel: 'icon', type: 'image/x-icon', href: 'https://aleksmalyavko.com/favicon.ico' },
-      { rel: 'icon', type: 'image/png', href: 'https://aleksmalyavko.com/images/icon.png' },
-      { rel: 'apple-touch-icon', href: 'https://aleksmalyavko.com/images/icon.png' },
-      { rel: 'shortcut icon', type: 'image/png', href: 'https://aleksmalyavko.com/images/icon.png' }
+      { rel: 'icon', type: 'image/x-icon', href: SITE_URL + '/favicon.ico' },
+      { rel: 'icon', type: 'image/png', href: SITE_URL + '/images/icon.png' },
+      { rel: 'apple-touch-icon', href: SITE_URL + '/images/icon.png' },
+      { rel: 'shortcut icon', type: 'image/png', href: SITE_URL + '/images/icon.png' }
     ],
     noscript: [{ innerHTML: 'This website requires JavaScript.' }],
     __dangerouslyDisableSanitizers: ['script'],
@@ -97,23 +99,26 @@ module.exports = {
     // prerender every project page so search engines get real HTML
     routes: projects.map(project => `/portfolio/${project.title}`)
   },
+  env: {
+    SITE_URL
+  },
   rootDir: __dirname,
   manifest: {
     name: 'Aleks Malyavko · Full-Stack Engineer',
     short_name: 'Aleks Malyavko',
     icons: [
       {
-        'src': 'https://aleksmalyavko.com/images/icon-512.png',
+        'src': SITE_URL + '/images/icon-512.png',
         'sizes': '512x512',
         'type': 'image/png'
       },
       {
-        'src': 'https://aleksmalyavko.com/images/icon-192.png',
+        'src': SITE_URL + '/images/icon-192.png',
         'sizes': '192x192',
         'type': 'image/png'
       },
       {
-        'src': 'https://aleksmalyavko.com/images/icon-64.png',
+        'src': SITE_URL + '/images/icon-64.png',
         'sizes': '64x64',
         'type': 'image/png'
       }
