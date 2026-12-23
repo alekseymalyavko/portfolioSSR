@@ -14,6 +14,11 @@
             {{text.btn}}
           </div>
         </nuxt-link>
+        <a :href="text.newSite.link" class="hero__new">
+          <div class="button button_secondary">
+            {{text.newSite.text}}
+          </div>
+        </a>
       </div>
       <div class="hero__icons" :class="{active: isActive, filled: fillIcons}">
         <div class="hero-icon left">
@@ -206,6 +211,12 @@ export default {
   }
   @media screen and (max-width: 330px) {
     padding-bottom: 30px;
+  }
+  // on phones the two buttons stack: the first one's bottom margin is enough
+  @media screen and (max-width: 480px) {
+    &__new .button {
+      margin-top: 0;
+    }
   }
 }
 

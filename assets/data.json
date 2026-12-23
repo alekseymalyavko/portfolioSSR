@@ -29,7 +29,11 @@
     "creative": " love ",
     "creativeTitle": "Click me :)",
     "caption2": "to create.",
-    "btn": "look portfolio"
+    "btn": "look portfolio",
+    "newSite": {
+      "text": "see the new version →",
+      "link": "https://www.aleksmalyavko.com/"
+    }
   },
   "about": {
     "sectionSubtitle": "who i am",
@@ -244,7 +248,8 @@
     }
   },
   "footer": {
-    "title": "Designed & Built by Aleks Malyavko 👽"
+    "title": "Designed & Built by Aleks Malyavko 👽",
+    "years": "© 2019–2026"
   },
   "error": {
     "notFound": "Page not found 👽",

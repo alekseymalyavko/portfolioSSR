@@ -14,7 +14,7 @@
         </li>
       </ul>
     </div>
-    <p class="footer__text text light">{{content.title}}</p>
+    <p class="footer__text text light">{{content.title}} · {{content.years}}</p>
   </footer>
 </template>
 
